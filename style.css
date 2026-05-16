@@ -1,0 +1,65 @@
+#topbar .logo {
+    display: flex;
+    justify-content: center;
+    background-color: hotpink;
+    padding: 12px 16px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    padding: 12px 16px;
+}
+
+.image-container img {
+     width: 500px;
+     height: 686px;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    background-color: hotpink;
+    padding: 12px 16px;
+}
+
+.nav-link {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+    color: purple;
+    flex-direction: row;
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: mediumvioletred;
+}
+
+#projects {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: mediumvioletred;
+}
+
+#contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: mediumvioletred;
+}
+
+@media screen and (max-width: 768px) {
+  main,
+  nav {
+    flex-direction: column;
+  }
+
+  .image-container img {
+     width: 250px;
+     height: 343px;
+}
+}
